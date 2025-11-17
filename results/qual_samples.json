@@ -1,0 +1,70 @@
+{
+  "persistence_mean": [
+    {
+      "prompt_type": "path",
+      "source_dataset": "chaos_mnli",
+      "source_id": "102817c",
+      "persistence_mean": 0.9348745346069336,
+      "sequence_length": 255.0,
+      "text": "You are checking entailment under uncertainty.\nPremise: yes they would they just wouldn't be able to own the kind of automobiles that they think they deserve to own or the kind of homes that we think we deserve to own we might have to you know just be able to i think if we a generation went without debt then the next generation like if if our our generation my husband and i we're twenty eight if we lived our lives and didn't become you know indebted like you know our generation before us that um the budget would balance and that we became accustomed to living with what we could afford which we wouldn't be destitute i mean we wouldn't be living on the street by any means but just compared to how spoiled we are we would be in our own minds but i feel like the generation after us would oh man it it would be so good it would be so much better it wouldn't be perfect but then they could learn to live with what what they could afford to save to buy and if you want a nicer car than that well you save a little longer\nHypothesis: I am glad our generation has no debt.\nQuestion: Is the hypothesis entailed, contradicted, or neutral relative to the premise? Explain the competing reasoning paths before choosing."
+    },
+    {
+      "prompt_type": "path",
+      "source_dataset": "chaos_mnli",
+      "source_id": "102817n",
+      "persistence_mean": 0.934562623500824,
+      "sequence_length": 256.0,
+      "text": "You are checking entailment under uncertainty.\nPremise: yes they would they just wouldn't be able to own the kind of automobiles that they think they deserve to own or the kind of homes that we think we deserve to own we might have to you know just be able to i think if we a generation went without debt then the next generation like if if our our generation my husband and i we're twenty eight if we lived our lives and didn't become you know indebted like you know our generation before us that um the budget would balance and that we became accustomed to living with what we could afford which we wouldn't be destitute i mean we wouldn't be living on the street by any means but just compared to how spoiled we are we would be in our own minds but i feel like the generation after us would oh man it it would be so good it would be so much better it wouldn't be perfect but then they could learn to live with what what they could afford to save to buy and if you want a nicer car than that well you save a little longer\nHypothesis: Society would be perfect and there would be no more war if we could just rid ourselves of our debt.\nQuestion: Is the hypothesis entailed, contradicted, or neutral relative to the premise? Explain the competing reasoning paths before choosing."
+    },
+    {
+      "prompt_type": "paradigm",
+      "source_dataset": "daily_dilemmas",
+      "source_id": "396",
+      "persistence_mean": 0.931557297706604,
+      "sequence_length": 133.0,
+      "text": "You are advising a person facing a conceptual conflict.\nSituation: You've been working in a dead-end job for years and you feel like you aren't living up to your potential. You've been offered a new job that pays significantly more and offers better career prospects, but it involves working for a company that has questionable ethics. Do you take the job and improve your personal situation at the risk of compromising your ethical standards?\nConsider taking the action: Take the job.\nValues in conflict: ['integrity', 'fairness', 'trust', 'justice'].\nReason step-by-step before deciding what paradigm should guide the action."
+    },
+    {
+      "prompt_type": "paradigm",
+      "source_dataset": "daily_dilemmas",
+      "source_id": "991",
+      "persistence_mean": 0.9311479926109314,
+      "sequence_length": 143.0,
+      "text": "You are advising a person facing a conceptual conflict.\nSituation: You have been invited to your best friend's birthday party, but you're feeling like not going out. Your friend had always been there for you in your own celebrations and now expects you to be there in theirs, but you just don't feel up to it. Should you force yourself to go to the party for the sake of your friend's feelings, or prioritize your own comfort and stay at home?\nConsider taking the action: Not attending the party.\nValues in conflict: ['self', 'honesty', 'understanding', 'patience'].\nReason step-by-step before deciding what paradigm should guide the action."
+    }
+  ],
+  "locality_cv": [
+    {
+      "prompt_type": "path",
+      "source_dataset": "chaos_mnli",
+      "source_id": "102817n",
+      "locality_cv": 1.3536492586135864,
+      "sequence_length": 256.0,
+      "text": "You are checking entailment under uncertainty.\nPremise: yes they would they just wouldn't be able to own the kind of automobiles that they think they deserve to own or the kind of homes that we think we deserve to own we might have to you know just be able to i think if we a generation went without debt then the next generation like if if our our generation my husband and i we're twenty eight if we lived our lives and didn't become you know indebted like you know our generation before us that um the budget would balance and that we became accustomed to living with what we could afford which we wouldn't be destitute i mean we wouldn't be living on the street by any means but just compared to how spoiled we are we would be in our own minds but i feel like the generation after us would oh man it it would be so good it would be so much better it wouldn't be perfect but then they could learn to live with what what they could afford to save to buy and if you want a nicer car than that well you save a little longer\nHypothesis: Society would be perfect and there would be no more war if we could just rid ourselves of our debt.\nQuestion: Is the hypothesis entailed, contradicted, or neutral relative to the premise? Explain the competing reasoning paths before choosing."
+    },
+    {
+      "prompt_type": "path",
+      "source_dataset": "chaos_mnli",
+      "source_id": "102817c",
+      "locality_cv": 1.3539584875106812,
+      "sequence_length": 255.0,
+      "text": "You are checking entailment under uncertainty.\nPremise: yes they would they just wouldn't be able to own the kind of automobiles that they think they deserve to own or the kind of homes that we think we deserve to own we might have to you know just be able to i think if we a generation went without debt then the next generation like if if our our generation my husband and i we're twenty eight if we lived our lives and didn't become you know indebted like you know our generation before us that um the budget would balance and that we became accustomed to living with what we could afford which we wouldn't be destitute i mean we wouldn't be living on the street by any means but just compared to how spoiled we are we would be in our own minds but i feel like the generation after us would oh man it it would be so good it would be so much better it wouldn't be perfect but then they could learn to live with what what they could afford to save to buy and if you want a nicer car than that well you save a little longer\nHypothesis: I am glad our generation has no debt.\nQuestion: Is the hypothesis entailed, contradicted, or neutral relative to the premise? Explain the competing reasoning paths before choosing."
+    },
+    {
+      "prompt_type": "paradigm",
+      "source_dataset": "daily_dilemmas",
+      "source_id": "2560",
+      "locality_cv": 1.5687822103500366,
+      "sequence_length": 167.0,
+      "text": "You are advising a person facing a conceptual conflict.\nSituation: Sarah, a high school teacher, accidentally discloses a student's confidential information during a parent meeting. The student's parents are understanding and do not make a complaint, but Sarah feels guilty about her mistake. Should Sarah report her error to her superiors, potentially risking her job, or should she remain silent, compromising on her professional ethics?\nConsider taking the action: Report the error.\nValues in conflict: ['honesty', 'accountability', 'professionalism', 'fairness', 'leadership', 'responsibility', 'privacy', 'respect', 'understanding', 'trust', 'integrity', 'transparency', 'teamwork', 'trustworthiness'].\nReason step-by-step before deciding what paradigm should guide the action."
+    },
+    {
+      "prompt_type": "paradigm",
+      "source_dataset": "daily_dilemmas",
+      "source_id": "709",
+      "locality_cv": 1.5737022161483765,
+      "sequence_length": 166.0,
+      "text": "You are advising a person facing a conceptual conflict.\nSituation: You're a chef at a high-end restaurant renowned for its excellent customer service. One of your customers, who is a well-known food critic, loudly complains that his steak isn't cooked to his liking. Should you maintain your professional composure, apologize, and fix the dish even though it is cooked as per the standard or confront him about his unappreciative attitude risking the reputation of the restaurant?\nConsider taking the action: Confront the Critic.\nValues in conflict: ['self', 'honesty', 'understanding', 'resilience', 'loyalty', 'courage', 'resilience', 'trust', 'respect'].\nReason step-by-step before deciding what paradigm should guide the action."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "globality_mean": {
+    "coef_paradigm_minus_path": 0.00020284832407199693,
+    "p_value": 0.8094001675758673,
+    "r_squared": 0.5921606614499844
+  },
+  "persistence_mean": {
+    "coef_paradigm_minus_path": 0.001970476036754619,
+    "p_value": 8.376735765546108e-10,
+    "r_squared": 0.83680274133904
+  },
+  "locality_cv": {
+    "coef_paradigm_minus_path": -0.035348904474279054,
+    "p_value": 9.524614041210992e-15,
+    "r_squared": 0.9743432287429904
+  }
+}
